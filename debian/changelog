@@ -1,3 +1,10 @@
+qcom-diag-router (1.0.2-0qli2) forky; urgency=medium
+
+  [ Agathe Porte ]
+  * Use dh-sequence-installsysusers (fixes status=217/USER)
+
+ -- Debusine Action Bot <noreply@bot.invalid>  Mon, 30 Nov 2026 13:39:35 +0000
+
 qcom-diag-router (1.0.2-0qli1~bpo13+1) trixie; urgency=medium
 
   [ Agathe Porte ]
