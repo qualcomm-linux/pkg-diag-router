@@ -1,3 +1,9 @@
+qcom-diag-router (1.0.2-0qli2~bpo13+1~) UNRELEASED; urgency=medium
+
+  * Rebuild for trixie.
+
+ -- Agathe Porte <agathe.porte@oss.qualcomm.com>  Mon, 30 Nov 2026 13:55:50 +0000
+
 qcom-diag-router (1.0.2-0qli2) forky; urgency=medium
 
   [ Agathe Porte ]
